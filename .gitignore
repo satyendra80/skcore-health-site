@@ -2,3 +2,12 @@
 Website/ 
 
 _backup_2026-09-27/
+
+_proposed/
+
+# Private: resumes, biodata, original photos, personal documents — never publish
+_private/
+*.pdf
+*.docx
+*.doc
+*_raw-*.jpg
