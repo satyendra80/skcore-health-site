@@ -24,8 +24,8 @@
   .pol-head{padding:26px 36px 22px;border-radius:20px 20px 0 0;
     display:flex;align-items:flex-start;justify-content:space-between;
     gap:16px;flex-shrink:0}
-  .pol-head.privacy-head{background:linear-gradient(135deg,#0b2840,#0d72ae)}
-  .pol-head.security-head{background:linear-gradient(135deg,#061a2d,#7c3aed)}
+  .pol-head.privacy-head{background:linear-gradient(135deg,#102B46,#16866E)}
+  .pol-head.security-head{background:linear-gradient(135deg,#0b1f33,#16866E)}
   .pol-head-copy h2{color:#fff;font-family:Manrope,sans-serif;font-size:20px;
     font-weight:800;margin:0 0 4px}
   .pol-head-copy p{color:rgba(255,255,255,.65);font-size:12.5px;margin:0}
@@ -42,19 +42,19 @@
 
   /* Typography inside policy */
   .pol-body h3{font-family:Manrope,sans-serif;font-size:15px;font-weight:800;
-    color:#0b2840;margin:28px 0 8px;padding-bottom:6px;
+    color:#102B46;margin:28px 0 8px;padding-bottom:6px;
     border-bottom:1.5px solid #edf2f7}
   .pol-body h3:first-child{margin-top:0}
   .pol-body p{font-size:13.5px;color:#374151;line-height:1.7;margin:0 0 10px}
   .pol-body ul{margin:6px 0 12px 0;padding-left:20px}
   .pol-body ul li{font-size:13px;color:#374151;line-height:1.6;margin-bottom:4px}
-  .pol-body strong{color:#0b2840}
-  .pol-body a{color:#0d72ae;text-decoration:none}
+  .pol-body strong{color:#102B46}
+  .pol-body a{color:#16866E;text-decoration:none}
   .pol-body a:hover{text-decoration:underline}
 
   .pol-badge-row{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
   .pol-badge{font-size:11px;font-weight:700;padding:4px 12px;border-radius:20px}
-  .pol-badge.blue{background:#e8f4ff;color:#0d72ae}
+  .pol-badge.blue{background:#e8f4ff;color:#16866E}
   .pol-badge.green{background:#f0fff4;color:#166534}
   .pol-badge.purple{background:#f5f3ff;color:#6d28d9}
 
@@ -63,7 +63,7 @@
     display:flex;align-items:center;justify-content:space-between;
     flex-shrink:0;flex-wrap:wrap;gap:10px}
   .pol-footer-bar span{font-size:12px;color:#6b7280}
-  .pol-footer-bar a{font-size:12px;color:#0d72ae;font-weight:600;text-decoration:none}
+  .pol-footer-bar a{font-size:12px;color:#16866E;font-weight:600;text-decoration:none}
   `;
   var el = document.createElement('style');
   el.textContent = css;
@@ -82,17 +82,17 @@
       <div class="pol-head privacy-head">
         <div class="pol-head-copy">
           <h2 id="priv-title">🔒 Privacy Policy</h2>
-          <p>SKCore Health Technologies Pvt. Ltd. · Effective: August 2026 · Version 1.0</p>
+          <p>SKCore Health Technologies Pvt. Ltd. · Effective: August 2026 · Version 1.1 (updated October 2026)</p>
         </div>
         <button class="pol-close-btn" data-pol-close="privacy-overlay" aria-label="Close">✕</button>
       </div>
       <div class="pol-body">
 
-        <p>SKCore Health Technologies Pvt. Ltd. (<strong>"SKCore"</strong>, <strong>"we"</strong>, <strong>"us"</strong>) is committed to protecting your personal data and health information. This Privacy Policy describes how we collect, use, share, and safeguard information when you interact with our products, website (<strong>skcorehealth.com</strong>), and services, in compliance with the <strong>Digital Personal Data Protection Act, 2023 (DPDP Act)</strong> and applicable healthcare regulations in India.</p>
+        <p>SKCore Health Technologies Pvt. Ltd. (<strong>"SKCore"</strong>, <strong>"we"</strong>, <strong>"us"</strong>) is committed to protecting your personal data and health information. This Privacy Policy describes how we collect, use, share, and safeguard information when you interact with our products, website (<strong>skcorehealth.com</strong>), and services, and is designed to meet the requirements of the <strong>Digital Personal Data Protection Act, 2023 (DPDP Act)</strong>, the DPDP Rules, 2025 and applicable healthcare regulations in India.</p>
 
         <div class="pol-badge-row">
           <span class="pol-badge blue">Designed for DPDP Act 2023</span>
-          <span class="pol-badge purple">ISO/IEC 27701:2019 PIMS</span>
+          <span class="pol-badge purple">ISO/IEC 27701 — Aligned, Not Certified</span>
           <span class="pol-badge blue">ABDM Integration In Progress</span>
           <span class="pol-badge green">FHIR R4 Consent-Based Exchange</span>
           <span class="pol-badge green">No Data Sale</span>
@@ -140,7 +140,7 @@
         <ul>
           <li><strong>Website enquiry data</strong> — retained for 24 months, then permanently deleted.</li>
           <li><strong>Clinical data in hospital deployments</strong> — retained per your organisation's data retention policy and applicable MCI/NMC guidelines (minimum 5 years for medical records).</li>
-          <li><strong>Audit logs</strong> — retained for 7 years to meet regulatory requirements.</li>
+          <li><strong>Audit logs</strong> — in SKCore products, designed to be retained for 7 years to meet regulatory requirements.</li>
           <li><strong>ABHA-linked records</strong> — subject to ABDM Health Data Retention Policy.</li>
         </ul>
 
@@ -156,7 +156,7 @@
         <p>To exercise any right, email: <a href="mailto:info@skcorehealth.com">info@skcorehealth.com</a></p>
 
         <h3>7. Security of Your Data</h3>
-        <p>We implement administrative, technical, and physical safeguards including AES-256 encryption at rest, TLS 1.3 in transit, role-based access control, and continuous security monitoring. Please refer to our <strong>Security Policy</strong> for full details.</p>
+        <p>This website is served over HTTPS. SKCore products are being built with administrative, technical and physical safeguards including AES-256 encryption at rest, TLS 1.3 in transit, role-based access control and security monitoring. Please refer to our <strong>Security Policy</strong> for full details.</p>
 
         <h3>8. Cookies</h3>
         <p>When you first visit, we ask you to <strong>Accept</strong> or <strong>Reject</strong> analytics. Nothing about your visit is recorded until you choose.</p>
@@ -181,7 +181,7 @@
           Email: <a href="mailto:info@skcorehealth.com">info@skcorehealth.com</a><br/>
           Response time: within 72 hours of receipt.
         </p>
-        <p>If you are not satisfied with our response, you may lodge a complaint with the <strong>Data Protection Board of India</strong> once it is constituted under the DPDP Act 2023.</p>
+        <p>If you are not satisfied with our response, you may lodge a complaint with the <strong>Data Protection Board of India</strong>, established under the DPDP Act 2023 and the DPDP Rules, 2025, once it begins accepting complaints.</p>
 
       </div>
       <div class="pol-footer-bar">
@@ -197,20 +197,20 @@
       <div class="pol-head security-head">
         <div class="pol-head-copy">
           <h2 id="sec-title">🛡️ Security Policy</h2>
-          <p>SKCore Health Technologies Pvt. Ltd. · Effective: August 2026 · Version 1.0</p>
+          <p>SKCore Health Technologies Pvt. Ltd. · Effective: August 2026 · Version 1.1 (updated October 2026)</p>
         </div>
         <button class="pol-close-btn" data-pol-close="security-overlay" aria-label="Close">✕</button>
       </div>
       <div class="pol-body">
 
-        <p>SKCore Health Technologies Pvt. Ltd. treats the security of clinical and personal data as a fundamental obligation. This Security Policy outlines the controls, practices, and standards we apply across all SKCore products and infrastructure to protect patient health information, organisational data, and system integrity.</p>
+        <p>SKCore Health Technologies Pvt. Ltd. treats the security of clinical and personal data as a fundamental obligation. This Security Policy outlines the controls and standards SKCore products are being designed to, and the practices we will operate as products move from development and testing to deployment. All SKCore products are currently in development and testing; items described as planned or as targets are not yet in operation.</p>
 
         <div class="pol-badge-row">
           <span class="pol-badge purple">ISO standards — aligned (see §1)</span>
           <span class="pol-badge blue">AES-256 Encryption</span>
           <span class="pol-badge blue">TLS 1.3 In Transit</span>
           <span class="pol-badge green">Zero Trust Architecture</span>
-          <span class="pol-badge green">Continuous Security Monitoring</span>
+          <span class="pol-badge green">Security Monitoring — Planned</span>
         </div>
 
         <h3>1. Security &amp; Quality Framework</h3>
@@ -229,15 +229,15 @@
         <ul>
           <li><strong>Confidentiality</strong> — health data is accessible only to authorised users with a legitimate clinical need.</li>
           <li><strong>Integrity</strong> — every data modification is immutably logged with user identity, timestamp, and change details.</li>
-          <li><strong>Availability</strong> — systems are designed for 99.9% uptime with automated failover and tested disaster recovery.</li>
+          <li><strong>Availability</strong> — systems are being designed for 99.9% uptime with automated failover, and disaster recovery will be tested before go-live.</li>
         </ul>
 
         <h3>2. Data Encryption</h3>
         <ul>
-          <li><strong>At rest</strong> — AES-256 encryption for all databases, file stores, and backups. Encryption keys are rotated quarterly and managed via a Hardware Security Module (HSM).</li>
+          <li><strong>At rest</strong> — AES-256 encryption for all databases, file stores, and backups. Quarterly key rotation and managed key storage (KMS/HSM) are planned for production deployments.</li>
           <li><strong>In transit</strong> — TLS 1.3 enforced for all API endpoints, web interfaces, and inter-service communication. TLS 1.0/1.1 are disabled.</li>
-          <li><strong>ABHA/FHIR exchange</strong> — end-to-end encrypted per ABDM security specifications using patient consent-bound tokens.</li>
-          <li><strong>Backup data</strong> — encrypted with separate keys stored in geographically distinct vaults.</li>
+          <li><strong>ABHA/FHIR exchange</strong> — will follow ABDM security specifications using patient consent-bound tokens (ABDM integration in progress).</li>
+          <li><strong>Backup data</strong> — to be encrypted with separate keys and stored in a separate location.</li>
         </ul>
 
         <h3>3. Access Control</h3>
@@ -253,34 +253,34 @@
         <ul>
           <li>Every data access, modification, export, and authentication event is recorded in a tamper-evident audit log.</li>
           <li>Logs capture: user ID, role, timestamp (UTC), action, affected record, source IP, and session ID.</li>
-          <li>Audit logs are write-once, retained for 7 years, and exportable for regulatory review.</li>
+          <li>Audit logs are designed to be write-once, retained for 7 years, and exportable for regulatory review.</li>
           <li>AI-generated suggestions are logged with a separate flag distinguishing them from clinician-entered data.</li>
         </ul>
 
         <h3>5. Vulnerability Management</h3>
         <ul>
-          <li><strong>Patch management</strong> — critical vulnerabilities patched within 24 hours; high within 72 hours; medium within 14 days.</li>
+          <li><strong>Patch management</strong> — target timelines — critical vulnerabilities within 24 hours, high within 72 hours, medium within 14 days.</li>
           <li><strong>Dependency scanning</strong> — automated scanning of all third-party libraries in the CI/CD pipeline via OWASP Dependency-Check and Trivy.</li>
-          <li><strong>Penetration testing</strong> — annual third-party penetration test; results and remediation tracked to closure.</li>
+          <li><strong>Penetration testing</strong> — an independent third-party penetration test is planned before first production deployment and annually after that, with remediation tracked to closure.</li>
           <li><strong>Static code analysis</strong> — SAST tools run on every pull request; no high-severity findings merge to main.</li>
           <li><strong>Container security</strong> — all Docker images scanned before deployment; distroless base images used where possible.</li>
         </ul>
 
         <h3>6. Network & Infrastructure Security</h3>
         <ul>
-          <li>Web application firewall (WAF) protecting all public-facing endpoints.</li>
-          <li>DDoS mitigation at the edge layer.</li>
+          <li>Web application firewall (WAF) planned for all public-facing product endpoints.</li>
+          <li>DDoS mitigation at the edge layer (planned for production).</li>
           <li>Network segmentation — clinical data networks isolated from corporate and internet-facing zones.</li>
           <li>IoMT device monitoring — SKCore CyberSecure continuously monitors medical device traffic for anomalies and policy violations.</li>
           <li>HL7 and FHIR API anomaly detection with automated alerting.</li>
         </ul>
 
         <h3>7. Incident Response</h3>
-        <p>We maintain a documented Incident Response Plan tested via tabletop exercises twice a year:</p>
+        <p>We are preparing an Incident Response Plan, to be tested through tabletop exercises twice a year once products are deployed. Planned approach and targets:</p>
         <ul>
           <li><strong>Detection</strong> — SIEM monitoring with automated alerting for indicators of compromise.</li>
           <li><strong>Containment</strong> — affected systems isolated within 15 minutes of confirmed incident.</li>
-          <li><strong>Notification</strong> — affected organisations notified within 6 hours of a confirmed breach; CERT-In notified within 6 hours per IT Amendment Rules 2022.</li>
+          <li><strong>Notification</strong> — CERT-In informed within 6 hours of noticing a reportable cyber incident (CERT-In Directions, April 2022); affected organisations informed without delay; and, once the DPDP breach rules apply (May 2027), affected individuals and the Data Protection Board informed without delay, with a detailed report to the Board within 72 hours.</li>
           <li><strong>Recovery</strong> — RTO (Recovery Time Objective) of 4 hours; RPO (Recovery Point Objective) of 1 hour for clinical data.</li>
           <li><strong>Post-incident review</strong> — root cause analysis and remediation completed within 30 days.</li>
         </ul>
@@ -297,21 +297,21 @@
         <h3>9. Third-Party & Supply Chain Security</h3>
         <ul>
           <li>All third-party vendors handling personal data sign a Data Processing Agreement (DPA) before onboarding.</li>
-          <li>Vendor security assessments conducted annually; critical vendors reviewed quarterly.</li>
+          <li>Vendor security assessments planned annually, with critical vendors reviewed quarterly.</li>
           <li>Open-source components reviewed against known CVE databases before inclusion.</li>
         </ul>
 
         <h3>10. Physical Security</h3>
-        <p>SKCore products are deployed on customer-controlled infrastructure or approved cloud providers. Where SKCore operates shared infrastructure, physical access controls include biometric entry, CCTV, and visitor logs.</p>
+        <p>SKCore products are deployed on customer-controlled infrastructure or approved cloud providers. Where SKCore operates shared infrastructure, it will use approved cloud data centres with physical access controls such as biometric entry, CCTV and visitor logs.</p>
 
         <h3>11. Compliance &amp; Certifications</h3>
         <p><strong>ISO standards:</strong> the standards listed in Section 1 guide how we design and build our products. SKCore does not yet hold any ISO certification; certification will be pursued as products move to deployment.</p>
         <p><strong>Regulatory &amp; Statutory Compliance:</strong></p>
         <ul>
-          <li><strong>DPDP Act 2023</strong> — data fiduciary obligations, consent management, breach notification to Data Protection Board of India.</li>
-          <li><strong>IT Act 2000 &amp; IT (Amendment) Rules 2022</strong> — reasonable security practices (RBAC, encryption, audit logs), 6-hour CERT-In breach reporting.</li>
+          <li><strong>DPDP Act 2023 &amp; DPDP Rules 2025</strong> — designed for data fiduciary obligations, consent management and breach notification to the Data Protection Board of India (main obligations apply from May 2027).</li>
+          <li><strong>IT Act 2000 &amp; CERT-In Directions (April 2022)</strong> — reasonable security practices (RBAC, encryption, audit logs) and 6-hour reporting of cyber incidents to CERT-In.</li>
           <li><strong>ABDM Security Guidelines</strong> — health data handling, ABHA consent-bound token exchange, PHR security.</li>
-          <li><strong>CDSCO SaMD Guidelines</strong> — software risk classification, design validation, post-market surveillance for AI-assisted clinical decision support.</li>
+          <li><strong>CDSCO Medical Device Software guidance (2026)</strong> — intended-use statements, Class A–D risk classification, design validation and post-market surveillance for AI-assisted clinical decision support.</li>
           <li><strong>NABH Standards</strong> — information security requirements for hospital accreditation (MOM.5, HIC standards).</li>
           <li><strong>NABL ISO 15189</strong> — quality and competence requirements for medical laboratories; applicable to SKCore LIS.</li>
           <li><strong>NCG Guidelines</strong> — National Cancer Grid data security, protocol integrity, and multi-centre trial data governance; applicable to COMS.</li>
@@ -327,7 +327,7 @@
           SKCore Health Technologies Pvt. Ltd.<br/>
           India<br/>
           Email: <a href="mailto:info@skcorehealth.com">info@skcorehealth.com</a><br/>
-          PGP key available on request.
+          Please write “Security” in the subject line.
         </p>
 
       </div>

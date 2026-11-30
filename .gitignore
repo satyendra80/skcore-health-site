@@ -11,3 +11,6 @@ _private/
 *.docx
 *.doc
 *_raw-*.jpg
+
+# Public resources (corporate presentation) - allowed despite *.pdf above
+!assets/resources/*.pdf

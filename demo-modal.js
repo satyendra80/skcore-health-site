@@ -28,8 +28,8 @@ const FORMS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbz-JkCwwDHOvw9fe
 
   /* Header band */
   .skc-head{padding:30px 36px 26px;border-radius:20px 20px 0 0;position:relative}
-  .skc-head.demo-head{background:linear-gradient(135deg,#0b2840 0%,#0d72ae 100%)}
-  .skc-head.contact-head{background:linear-gradient(135deg,#061a2d 0%,#0d72ae 70%,#52d4df 100%)}
+  .skc-head.demo-head{background:linear-gradient(135deg,#102B46 0%,#16866E 100%)}
+  .skc-head.contact-head{background:linear-gradient(135deg,#0b1f33 0%,#16866E 70%,#27A9C7 100%)}
   .skc-head h2{color:#fff;font-family:Manrope,sans-serif;font-size:21px;
     font-weight:800;margin:0 0 5px}
   .skc-head p{color:rgba(255,255,255,.72);font-size:13.5px;margin:0}
@@ -44,13 +44,13 @@ const FORMS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbz-JkCwwDHOvw9fe
   .dm-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
   @media(max-width:500px){.dm-row{grid-template-columns:1fr}}
   .dm-field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
-  .dm-field label{font-size:13px;font-weight:600;color:#0b2840}
+  .dm-field label{font-size:13px;font-weight:600;color:#102B46}
   .dm-field input,.dm-field select,.dm-field textarea{
     border:1.5px solid #ccd8e4;border-radius:10px;padding:10px 14px;font-size:14px;
-    font-family:inherit;color:#061a2d;outline:none;
+    font-family:inherit;color:#0b1f33;outline:none;
     transition:border-color .2s,box-shadow .2s;background:#fafcff}
   .dm-field input:focus,.dm-field select:focus,.dm-field textarea:focus{
-    border-color:#0d72ae;box-shadow:0 0 0 3px rgba(13,114,174,.13);background:#fff}
+    border-color:#16866E;box-shadow:0 0 0 3px rgba(22,134,110,.13);background:#fff}
   .dm-field textarea{resize:vertical;min-height:76px}
   .req{color:#e53e3e}
 
@@ -58,8 +58,8 @@ const FORMS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbz-JkCwwDHOvw9fe
   .skc-submit{width:100%;border:none;border-radius:12px;padding:14px;font-size:15px;
     font-weight:700;font-family:Manrope,sans-serif;cursor:pointer;
     transition:opacity .2s,transform .15s;color:#fff}
-  .skc-submit.demo-btn{background:linear-gradient(135deg,#0d72ae,#0b2840)}
-  .skc-submit.contact-btn{background:linear-gradient(135deg,#52d4df,#0d72ae)}
+  .skc-submit.demo-btn{background:linear-gradient(135deg,#16866E,#102B46)}
+  .skc-submit.contact-btn{background:linear-gradient(135deg,#27A9C7,#16866E)}
   .skc-submit:hover{opacity:.9;transform:translateY(-1px)}
   .skc-submit:disabled{opacity:.6;cursor:not-allowed;transform:none}
 
@@ -68,13 +68,13 @@ const FORMS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbz-JkCwwDHOvw9fe
     border-radius:10px;padding:10px 14px;font-size:13px;color:#c53030;margin-bottom:14px}
   .skc-success{display:none;text-align:center;padding:16px 0}
   .skc-success .s-tick{font-size:46px;margin-bottom:12px}
-  .skc-success h3{color:#0b2840;font-family:Manrope,sans-serif;font-size:20px;margin:0 0 8px}
+  .skc-success h3{color:#102B46;font-family:Manrope,sans-serif;font-size:20px;margin:0 0 8px}
   .skc-success p{color:#4a5568;font-size:14px;margin:0}
 
   .skc-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
   .skc-consent{display:flex;gap:8px;align-items:flex-start;font-size:12px;color:#4a5568;margin:4px 0 14px;line-height:1.5;font-weight:400}
   .skc-consent input{margin-top:3px;flex-shrink:0;width:16px;height:16px}
-  .skc-consent a{color:#0d72ae}
+  .skc-consent a{color:#16866E}
 
   /* Badge strip */
   .skc-badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;padding-top:16px;
@@ -126,6 +126,7 @@ const FORMS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbz-JkCwwDHOvw9fe
             <label for="dm-product">Product(s) of Interest</label>
             <select id="dm-product" name="product">
               <option value="">— Select a product —</option>
+              <option>SKCore Healthcare OS — platform discussion</option>
               <option>SKCore COMS — Oncology Management</option>
               <option>SKCore PHR — Women's Health</option>
               <option>SKCore MHA — Mental Health</option>
@@ -206,6 +207,8 @@ const FORMS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbz-JkCwwDHOvw9fe
               <option>Investor / Incubator Enquiry</option>
               <option>Pilot Partnership</option>
               <option>Grant / Incubation Programme</option>
+              <option>Technology / Device Partnership</option>
+              <option>Developer / API Integration</option>
             </select>
           </div>
           <div class="dm-field">
@@ -247,8 +250,21 @@ function closeModal(id) {
 }
 
 /* Pre-select a <select> option whose text contains the given phrase */
+var SKC_HINTS = {
+  'Pilot Partnership': 'Clinical area and workflow you would like to pilot, site readiness and preferred timeline…',
+  'Investor / Incubator Enquiry': 'Your organisation, role and investment or partnership interest…',
+  'Technology / Device Partnership': 'Company, product or device type, integration interest and a technical contact…',
+  'Developer / API Integration': 'Your organisation, use case and API / FHIR interest…',
+  'SKCore Healthcare OS — platform discussion': 'Facility type, your role, current systems (HIS, LIS, RIS…) and the area you are most interested in…'
+};
+function applyHint(selectId) {
+  var sel = document.getElementById(selectId); if (!sel) return;
+  var box = document.getElementById(selectId === 'dm-product' ? 'dm-msg' : 'ct-msg'); if (!box) return;
+  if (!box.getAttribute('data-default-ph')) box.setAttribute('data-default-ph', box.getAttribute('placeholder') || '');
+  box.setAttribute('placeholder', SKC_HINTS[sel.value] || box.getAttribute('data-default-ph'));
+}
 function preselect(selectId, phrase) {
-  if (!phrase) return;
+  if (!phrase) { applyHint(selectId); return; }
   var sel = document.getElementById(selectId);
   if (!sel) return;
   var p = phrase.toLowerCase();
@@ -256,6 +272,7 @@ function preselect(selectId, phrase) {
     var t = sel.options[i].text.toLowerCase();
     if (t && sel.options[i].value !== '' && (t.indexOf(p) !== -1 || p.indexOf(t.split(' —')[0]) !== -1)) {
       sel.selectedIndex = i;
+      applyHint(selectId);
       return;
     }
   }
@@ -265,6 +282,10 @@ function preselect(selectId, phrase) {
    WIRE-UP
 ═══════════════════════════════════════════════════════════════════════ */
 function initForms() {
+  ['dm-product', 'ct-subject'].forEach(function (id) {
+    var s = document.getElementById(id);
+    if (s) s.addEventListener('change', function () { applyHint(id); });
+  });
 
   document.querySelectorAll('.skc-close').forEach(function (btn) {
     btn.addEventListener('click', function () { closeModal(btn.dataset.close); });
